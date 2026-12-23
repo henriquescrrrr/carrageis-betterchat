@@ -1,6 +1,6 @@
 # BetterChat
 
-A modern, production-ready chat formatting plugin for **Paper/Purpur 1.21.11**.  
+A modern, production-ready chat formatting plugin for **Paper/Purpur 26.4 and 26.4.1**.  
 Uses **MiniMessage** (Adventure) for all formatting — no legacy color codes.
 
 ## Features
@@ -16,8 +16,8 @@ Uses **MiniMessage** (Adventure) for all formatting — no legacy color codes.
 
 ## Requirements
 
-- **Paper** or **Purpur** 1.21.11
-- **Java 21**
+- **Paper** or **Purpur** 26.4 and 26.4.1
+- **Java 25**
 - (Optional) **PlaceholderAPI** — for `%placeholder%` support
 - (Optional) **ServerRoles** — for role-based placeholders via PAPI
 
@@ -155,7 +155,7 @@ To create a new language, copy `en_US.yml`, rename it (e.g., `es_ES.yml`), trans
 - Use `/betterchat debugpapi <player>` to inspect chat format resolution stages
 - Use `/betterchat debugformat <player>` to inspect all format (chat/join/quit) resolution stages
 - Enable `debug.placeholder-flow: true` in config to log resolution stages per message (verbose)
-- Fully compatible with Paper 1.21.11 and Purpur 1.21.11
+- Built for Paper and Purpur 26.4 and 26.4.1
 
 ## Building
 
